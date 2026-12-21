@@ -99,7 +99,7 @@ def make_svg(
         )
 
     text_elements = []
-    baseline_offset = 3.1
+    baseline_offset = 0
 
     for index, line in enumerate(wrapped_lines):
         y = first_y + baseline_offset + index * LINE_SPACING_MM
